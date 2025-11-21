@@ -1,0 +1,719 @@
+
+
+.intro_logo_phone img {
+    width: 100%;
+    max-width: 1081px;
+}
+
+.cards_item.activ .cards_item_nonactive {
+    transform: perspective(600px) rotateY(-180deg);
+}
+
+.cards_item.activ .cards_item_nonactive_back {
+    transform: perspective(600px) rotateY(0);
+}
+
+.cards_item_nonactive_back{
+    transform: perspective(600px) rotateY(180deg);
+}
+
+.cards_item_nonactive{
+    transform: perspective(600px) rotateY(0);
+}
+
+.cards_item_nonactive_back, .cards_item_nonactive {
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transition: transform 0.5s ease;
+
+}
+
+.arrows {
+    padding-top: 285px;
+}
+
+body {
+    background: #000;
+}
+
+.steps_items {
+    margin-top: 80px;
+}
+
+.steps_item_tittle {
+    font-size: 28px;
+    text-transform: uppercase;
+    color: #f3b100;
+    line-height: 36px;
+    text-align: center;
+}
+
+.steps_item_text {
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #fff;
+    text-align: center;
+    /* margin-top: 12px; */
+    line-height: 36px;
+}
+
+.steps_item_buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    transition: all .5s;
+}
+
+.steps_item_button:last-child {
+    margin-left: 20px;
+}
+
+.steps_item_button img {
+    width: 100%;
+    max-width: 225px;
+    cursor: pointer;
+    transition: all .5s;
+    transform: scale(.9);
+}
+
+.steps_item_button:hover {
+    opacity: .5;
+    
+}
+
+.steps_item:nth-child(2) {
+    margin-top: 130px;
+}
+
+.steps_item:nth-child(3) {
+    margin-top: 130px;
+}
+
+.steps_item_button_rect {
+    width: 67px;
+    height: 67px;
+    border-radius: 15px;
+    background: #fff;
+    display: flex;
+}
+
+.steps_item_button .steps_item_button_rect img {
+    width: 41px;
+    display: block;
+    margin: auto;
+}
+
+.cards {
+    margin-top: 250px;
+}
+
+.cards_tittle {
+    font-size: 32px;
+    line-height: 48px;
+    color: #fff;
+    text-transform: uppercase;
+    text-align: center
+}
+
+.cards_items {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 79px;
+}
+
+.cards_item {
+    width: 272px;
+    height: 394px;
+    border-radius: 28px;
+    position: relative;
+}
+
+.cards_item_nonactive_back{
+    background-color: #f3b100;
+
+    border-radius: 28px;
+    width: 272px;
+    height: 394px;
+}
+
+.cards_item_tittle {
+    font-size: 31px;
+    color: #fff;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 110px;
+}
+
+.cards_item_tittle span {
+    font-size: 67px;
+}
+
+.cards_item_text {
+    font-size: 15px;
+    color: #000000;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 31px;
+}
+
+.cards_item_text span {
+    font-size: 23px;
+    color: #fff;
+}
+
+.cards_item {
+    margin-right: 12.42%;
+    cursor: pointer;
+}
+
+.cards_item:last-child {
+    margin-right: 0px;
+}
+
+.cards_item_nonactive {
+    background: url(/img/card_nonactive_bg.webp)center no-repeat;
+    width: 271px;
+    height: 393px;
+    border-radius: 32px;
+    margin-left: -8px;
+    margin-top: -8px;
+    position: absolute;
+}
+
+.pros {
+    margin-top: 412px;
+}
+
+.pros_tittle {
+    font-size: 32px;
+    line-height: 30px;
+    color: #fff;
+    text-transform: uppercase;
+    text-align: center
+}
+
+.pros_items {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 80px;
+    justify-content: center;
+}
+
+.pros_item {
+    width: 50%;
+    height: auto;
+    min-height: 140px;
+    margin: 0 10px;
+}
+
+
+.pros_item_tittle {
+    font-size: 28px;
+    color: #f3b100;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 30px;
+    letter-spacing: -0.02em;
+    font-weight: 100;
+
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+.pros_item_text {
+    font-size: 18px;
+    color: #fff;
+    text-transform: uppercase;
+    text-align: center;
+    /* max-width: 80%; */
+    margin: 0 auto;
+    margin-top: 24px;
+    line-height: 26px;
+    letter-spacing: -0.02em;
+    font-weight: 100;
+}
+
+.footer_logo_tittle {
+    font-size: 28px;
+    text-transform: uppercase;
+    color: #000;
+    text-align: center;
+    margin-top: 60px;font-weight: 100;
+}
+
+.footer_logo_text {
+    letter-spacing: -0.02em;
+    font-size: 16px;
+    line-height: 26.55px;
+    text-transform: uppercase;
+    color: #000;
+    text-align: center;
+    font-family: sports_world;
+    margin-top: 39px;    font-weight: 100;
+}
+
+.footer_step_wrapper_logo {
+    max-width: 238px;
+    margin-top: 62px;
+}
+
+.footer_step_wrapper_items_tittle {
+    font-size: 16px;     font-weight: 100;
+    text-transform: uppercase;
+    color: #000;
+    text-align: center;
+    margin-top: 56px;
+}
+
+.footer_step_wrapper_items {
+    display: flex;
+    align-items: center;
+    margin-top: 13px;
+    justify-content: center;
+}
+
+.footer_step_wrapper_item {
+    margin-right: 17px;
+    transition: all .5s;
+    cursor: pointer;
+}
+
+.footer_step_wrapper_item:hover {
+    transition: all .5s;
+    opacity: .5;
+}
+
+.footer_step_wrapper_item:last-child {
+    margin-right: 0px;
+}
+
+.footer_step_wrapper_item img {
+    height: 35px;
+}
+
+.footer_contact_wrapper_links {
+    margin-top: 27px;
+    list-style: none;
+}
+
+.footer_contact_wrapper_link {
+    margin-bottom: 14px;
+    font-size: 16px;
+    color: #000;
+    text-transform: uppercase;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: all .5s;
+
+}
+
+.footer_contact_wrapper{
+    width: 350px;
+
+}
+
+.footer_contact_wrapper_link:hover {
+    transition: all .5s;
+    color: #fff;
+}
+
+.footer_contact_wrapper .footer_logo_tittle{
+    text-align: left;
+}
+
+@media (min-width:0px) and (max-width:499px) {
+    .intro_logo {
+        width: 90%;
+    }
+
+    .footer_contact_wrapper_links{
+        margin-bottom: 65px;
+    }
+
+    .footer_logo_text{
+
+        margin-top: 10px;
+    }
+
+    .arrows{
+        padding-top: 70px;
+    }
+
+    .pros_item_tittle{
+        font-size: 14px;
+        line-height: 17px;
+    
+    }
+
+    .pros_item_text{
+        margin-top: 10px;
+        font-size: 11px;
+        line-height: 18px;
+    }
+
+    .pros_item{
+        width: 98%;
+    }
+
+    .pros{
+        margin-top: 110px;    padding: 0 4%;
+    }
+
+    .pros_tittle{
+        font-size: 14px;
+        line-height: normal;
+        margin-bottom: 26px;
+    }
+
+    .pros_items{
+        margin-top: 10px !important;
+    }
+
+    .steps_item_buttons_one .steps_item_button{
+        margin: 0 10px;
+    }
+
+    .intro {
+        margin-top: 50px;
+    }
+
+
+    .arrow_item {
+        margin-right: 30px;
+        transform: scale(.5);
+    }
+
+    .steps_tittle{
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    .steps_items{
+        margin-top: 20px;
+    }
+
+    .steps{
+        padding-top: 5px;
+    }
+
+    .steps_item_tittle{
+        line-height: normal;
+        font-size: 15px;
+    }
+
+    .steps_item_text{
+        font-size: 13px;
+        line-height: normal;
+    }
+
+    .cards_tittle{
+        font-size: 13px;
+        line-height: 15px;
+    }
+
+    .cards{
+        margin-top: 110px;
+
+    }
+
+    .cards .steps_content{
+        height: 165px;
+    }
+
+    .steps_item_button{
+        margin: 0 25px;
+    }
+
+    .steps_item:nth-child(2), .steps_item:nth-child(3){
+        margin-top: 55px;
+    }
+    
+
+    .steps_item_button img {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .steps_item_button:last-child {
+        margin-left: 0;
+    }
+
+    .steps_item_buttons{
+        margin-top: 5px;    transform: scale(.6);
+    }
+
+    .cards_items {
+        /* display: block; */
+
+        transform: scale(0.3);
+        position: relative;
+        top: -225px;
+    }
+
+    .cards_item{
+        display: block;
+        margin-bottom: 50px;
+    }
+
+
+    .pros_items {
+        display: block;
+    }
+
+    .pros_item {
+        display: block;
+        margin: 0 auto;
+        min-height: auto;
+        margin-bottom: 25px;    margin-bottom: 40px;
+    }
+
+    .pros_item:last-child {
+     
+    }
+
+    .footer_step_wrapper_logo {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .footer_contact_wrapper_link, .footer_contact_wrapper .footer_logo_tittle{
+        margin-left: 10px;    font-size: 12px;
+    }
+
+    .footer_logo_tittle{
+        font-size: 16px;
+    }
+
+    .footer_logo_text{
+        font-size: 12px;
+        line-height: 26px;
+    }
+
+    .footer_contact_wrapper_links{
+        margin-top: 17px;
+    }
+
+    .footer_logo_tittle{
+        margin-top: 30px;
+    }
+
+    .steps_item_button .steps_item_button_rect img{
+        width: 30px;
+    }
+
+    .steps_item_button_rect{
+        width: 50px;
+        height: 50px;
+    }
+}
+
+
+
+@media (min-width:500px) and (max-width:900px) {
+
+    .pros_item{
+        width: 100%;
+    }
+    
+    .footer_contact_wrapper{
+        margin: 0 auto;
+    }
+    
+    .footer_logo_text{
+        margin: 0 auto;
+    }
+
+    .cards_item{
+        
+        margin-right: 0;
+    }
+
+    .cards_item_nonactive_back{
+        transform: perspective(600px) rotateY(180deg) scale(0.5);
+    }
+
+    .cards_item_nonactive{
+        transform: scale(0.5);
+    }
+
+    .cards_item.activ .cards_item_nonactive {
+        transform: perspective(600px) rotateY(-180deg) scale(0.5);
+    }
+    
+    .cards_item.activ .cards_item_nonactive_back {
+        transform: perspective(600px) rotateY(0) scale(0.5);
+    }
+
+    .intro_logo {
+        width: 90%;
+    }
+
+    .intro {
+        padding-top: 50px;
+    }
+
+    .arrow_item {
+        margin-right: 80px
+    }
+
+    .cards_items {
+        /* display: block; */
+        /* transform: scale(0.6); */
+    }
+
+    .cards_item {
+        /* display: block;
+        margin: 0 auto;
+        margin-bottom: 50px; */
+    }
+
+    .cards_item:last-child {
+        margin: 0 auto;
+    }
+
+    .pros_items {
+        display: block;
+    }
+
+    .pros_item {
+        display: block;
+        margin: 0 auto;
+        margin-bottom: 50px;
+    }
+
+    .pros_item:last-child {
+        margin-bottom: 0px;
+    }
+
+    .footer_step_wrapper_logo {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .footer_contact_wrapper_link {
+        text-align: left;
+    }
+
+    .footer {
+        display: block;
+    }
+
+    .footer_step_wrapper {
+        margin: 0 auto;
+        padding-top: 50px !important;
+    }
+
+    .footer_contact_wrapper_links {
+        padding-bottom: 50px;
+    }
+}
+
+@media (min-width:800px) and (max-width:999px) {
+    .pros_items {
+        display: block
+    }
+
+    .pros_item {
+        display: block;
+        margin: 0 auto;
+        margin-bottom: 30px;
+    }
+
+    .pros_item:last-child {
+        margin-bottom: 0px;
+    }
+
+    .footer {
+        display: block;
+    }
+
+    .footer_step_wrapper_logo {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .footer_step_wrapper {
+        margin-left: 0px;
+        padding-top: 50px;
+    }
+
+    .footer_contact_wrapper_links {
+        text-align: center;
+        padding-bottom: 50px;
+    }
+}
+
+@keyframes vibrate-1 {
+    0% {
+        transform: translate(0)
+    }
+
+    20% {
+        transform: translate(-2px, 2px)
+    }
+
+    40% {
+        transform: translate(-2px, -2px)
+    }
+
+    60% {
+        transform: translate(2px, 2px)
+    }
+
+    80% {
+        transform: translate(2px, -2px)
+    }
+
+    to {
+        transform: translate(0)
+    }
+}
+
+@keyframes vibrate-3 {
+    0% {
+        transform: translate(0)
+    }
+
+    10% {
+        transform: translate(-2px, -2px)
+    }
+
+    20% {
+        transform: translate(2px, -2px)
+    }
+
+    30% {
+        transform: translate(-2px, 2px)
+    }
+
+    40% {
+        transform: translate(2px, 2px)
+    }
+
+    50% {
+        transform: translate(-2px, -2px)
+    }
+
+    60% {
+        transform: translate(2px, -2px)
+    }
+
+    70% {
+        transform: translate(-2px, 2px)
+    }
+
+    80% {
+        transform: translate(-2px, -2px)
+    }
+
+    90% {
+        transform: translate(2px, -2px)
+    }
+
+    to {
+        transform: translate(0)
+    }
+}
